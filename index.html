@@ -188,97 +188,43 @@
         </div>
       </div>
 
-      <!-- What We're Building (Auto-Advancing Venture Slideshow) -->
-      <div class="py-20 lg:py-28">
+      <!-- How We Build (Fit Addition) -->
+      <div class="py-20 lg:py-24 bg-white">
         <div class="max-w-7xl mx-auto px-6 lg:px-8">
-          <div class="mb-10">
-            <p class="text-[11px] font-semibold tracking-[0.16em] uppercase text-narvick-blue mb-3">
-              Products &amp; Solutions
-            </p>
-            <h2 class="font-display font-bold text-3xl md:text-5xl tracking-tight text-black">
-              What We're Building
-            </h2>
-          </div>
-
-          <!-- Venture Tabs + Slideshow Controls -->
-          <div class="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-narvick-border mb-8">
-            <div class="flex flex-wrap items-center gap-2.5" role="tablist">
-              <button type="button" data-tab="marketbridge" class="home-tab px-4 py-2 text-[13px] font-medium rounded-[4px] border transition-colors bg-narvick-blue text-white border-narvick-blue">
-                MarketBridge
-              </button>
-              <button type="button" data-tab="atlasfind" class="home-tab px-4 py-2 text-[13px] font-medium rounded-[4px] border transition-colors bg-white text-narvick-slate border-narvick-border hover:border-narvick-navy hover:text-narvick-navy">
-                AtlasFind
-              </button>
-              <button type="button" data-tab="codebridge" class="home-tab px-4 py-2 text-[13px] font-medium rounded-[4px] border transition-colors bg-white text-narvick-slate border-narvick-border hover:border-narvick-navy hover:text-narvick-navy">
-                CodeBridge
-              </button>
-              <button type="button" data-tab="cosmoride" class="home-tab px-4 py-2 text-[13px] font-medium rounded-[4px] border transition-colors bg-white text-narvick-slate border-narvick-border hover:border-narvick-navy hover:text-narvick-navy">
-                CosmoRide
-              </button>
-              <button type="button" data-tab="solis" class="home-tab px-4 py-2 text-[13px] font-medium rounded-[4px] border transition-colors bg-white text-narvick-slate border-narvick-border hover:border-narvick-navy hover:text-narvick-navy">
-                Solis OS
-              </button>
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-10 border-b border-narvick-border">
+            <div>
+              <p class="text-[11px] font-semibold tracking-[0.16em] uppercase text-narvick-blue mb-3">Operating Model</p>
+              <h2 class="font-display font-bold text-3xl md:text-4xl tracking-tight text-black">How We Build</h2>
             </div>
-            <div class="flex items-center gap-2">
-              <button type="button" id="slide-prev" class="w-9 h-9 rounded-[4px] border border-narvick-border bg-white text-narvick-navy hover:border-narvick-blue hover:text-narvick-blue transition-colors flex items-center justify-center" aria-label="Previous venture">
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path stroke-linecap="square" d="M15 6l-6 6 6 6"/></svg>
-              </button>
-              <button type="button" id="slide-next" class="w-9 h-9 rounded-[4px] border border-narvick-border bg-white text-narvick-navy hover:border-narvick-blue hover:text-narvick-blue transition-colors flex items-center justify-center" aria-label="Next venture">
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path stroke-linecap="square" d="M9 6l6 6-6 6"/></svg>
-              </button>
+            <div class="flex flex-wrap items-center gap-x-5 gap-y-2 text-[13px] text-narvick-slate">
+              <span class="font-medium text-narvick-navy">Active previews:</span>
+              <a href="https://marketbridge.com.ng" target="_blank" rel="noopener noreferrer" class="hover:text-narvick-blue transition-colors">MarketBridge &nearr;</a>
+              <a href="https://atlas-find.vercel.app" target="_blank" rel="noopener noreferrer" class="hover:text-narvick-blue transition-colors">AtlasFind &nearr;</a>
+              <a href="https://code-bridge-rosy.vercel.app" target="_blank" rel="noopener noreferrer" class="hover:text-narvick-blue transition-colors">CodeBridge &nearr;</a>
             </div>
           </div>
 
-          <!-- Active Venture Feature Panel -->
-          <div id="home-venture-panel" class="relative overflow-hidden bg-gradient-to-br from-narvick-blue-soft via-[#F7FAFF] to-white border border-[#DCE4F5] p-8 md:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 transition-opacity duration-200">
-            <div class="flex items-start gap-5 max-w-2xl">
-              <div id="tab-logo-box" class="w-16 h-16 rounded-[4px] bg-white border border-[#DCE4F5] text-narvick-blue flex items-center justify-center shrink-0 overflow-hidden p-2 mt-0.5">
-                <span id="tab-logo-fallback" class="font-display font-bold text-[1rem] tracking-tight">MB</span>
-              </div>
-              <div>
-                <div class="flex flex-wrap items-center gap-2 mb-1.5">
-                  <span class="inline-flex items-center gap-1.5 text-[11px] font-semibold tracking-[0.16em] uppercase text-narvick-blue">
-                    <span class="w-1.5 h-1.5 rounded-full bg-narvick-blue inline-block"></span>
-                    <span id="tab-category">Commerce</span>
-                  </span>
-                  <span class="text-narvick-slate/40">&middot;</span>
-                  <span id="tab-counter" class="text-[11px] font-medium text-narvick-slate">01 / 05</span>
-                  <span id="tab-status" class="text-[11px] font-medium px-2 py-0.5 bg-white border border-[#DCE4F5] text-narvick-navy">Launching Soon</span>
-                </div>
-                <h3 id="tab-title" class="text-[1.5rem] font-bold text-black mb-1.5">MarketBridge</h3>
-                <p id="tab-subtitle" class="text-[0.95rem] font-medium text-narvick-ink mb-2">B2B trade infrastructure for African markets</p>
-                <p id="tab-desc" class="text-[0.9375rem] leading-[1.65] text-narvick-slate">
-                  Connecting suppliers and buyers across borders with verified listings, escrow payments, and logistics coordination.
-                </p>
-              </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-narvick-border border-b border-narvick-border">
+            <div class="py-10 md:pr-8">
+              <span class="font-display font-bold text-2xl text-zinc-300 block mb-4">01</span>
+              <h3 class="font-display font-bold text-lg text-black mb-2">Ground-Up Validation</h3>
+              <p class="text-[14px] leading-relaxed text-narvick-slate">
+                We start inside high-density communities — campuses, operators, and builders — before scaling across markets.
+              </p>
             </div>
-            <div class="flex flex-col sm:flex-row md:flex-col items-start md:items-end gap-2.5 shrink-0">
-              <a id="tab-live-link" href="https://marketbridge.com.ng" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 text-[13px] font-medium bg-white border border-[#DCE4F5] text-narvick-navy hover:border-narvick-blue hover:text-narvick-blue transition-colors whitespace-nowrap">
-                Visit site &nearr;
-              </a>
-              <a href="#products" class="text-[14px] font-medium text-narvick-blue hover:underline whitespace-nowrap">
-                View all products &rarr;
-              </a>
+            <div class="py-10 md:px-8">
+              <span class="font-display font-bold text-2xl text-zinc-300 block mb-4">02</span>
+              <h3 class="font-display font-bold text-lg text-black mb-2">Infrastructure Discipline</h3>
+              <p class="text-[14px] leading-relaxed text-narvick-slate">
+                Clean architecture, predictable releases, and measurable reliability take precedence over short-term hype.
+              </p>
             </div>
-            <!-- Auto-Advance Progress Timer Bar -->
-            <div class="absolute bottom-0 left-0 right-0 h-[2px] bg-[#DCE4F5]">
-              <div id="slide-progress" class="h-full bg-narvick-blue transition-none" style="width: 0%;"></div>
-            </div>
-          </div>
-
-          <!-- Ecosystem Strip -->
-          <div class="grid grid-cols-1 sm:grid-cols-3 border-x border-b border-narvick-border bg-white">
-            <div class="px-6 py-4 border-b sm:border-b-0 sm:border-r border-narvick-border flex items-center justify-between">
-              <span class="text-[12px] font-medium text-narvick-slate">Active Ecosystem</span>
-              <span class="text-[13px] font-semibold text-narvick-navy">5 Ventures</span>
-            </div>
-            <div class="px-6 py-4 border-b sm:border-b-0 sm:border-r border-narvick-border flex items-center justify-between">
-              <span class="text-[12px] font-medium text-narvick-slate">Primary Base</span>
-              <span class="text-[13px] font-semibold text-narvick-navy">Nigeria &amp; Global</span>
-            </div>
-            <div class="px-6 py-4 flex items-center justify-between">
-              <span class="text-[12px] font-medium text-narvick-slate">Model</span>
-              <span class="text-[13px] font-semibold text-narvick-blue">Build &amp; Own</span>
+            <div class="py-10 md:pl-8">
+              <span class="font-display font-bold text-2xl text-zinc-300 block mb-4">03</span>
+              <h3 class="font-display font-bold text-lg text-black mb-2">Build &amp; Own</h3>
+              <p class="text-[14px] leading-relaxed text-narvick-slate">
+                Each venture operates with a clear thesis while sharing engineering standards, trust rails, and distribution.
+              </p>
             </div>
           </div>
         </div>
@@ -305,8 +251,8 @@
             </a>
             <a href="#partners" class="group flex flex-col justify-between p-6 bg-white border border-narvick-border rounded-[4px] hover:border-narvick-blue/50 hover:shadow-sm transition-all">
               <div>
-                <p class="font-display font-semibold text-[16px] text-black group-hover:text-narvick-blue transition-colors mb-1">Careers &amp; Partners</p>
-                <p class="text-[13px] text-narvick-slate">Join us or invest</p>
+                <p class="font-display font-semibold text-[16px] text-black group-hover:text-narvick-blue transition-colors mb-1">Partners &amp; Investors</p>
+                <p class="text-[13px] text-narvick-slate">Invest, back, or partner</p>
               </div>
               <span class="mt-5 text-narvick-slate group-hover:text-narvick-blue group-hover:translate-x-1 transition-all inline-block">&rarr;</span>
             </a>
@@ -539,19 +485,22 @@
           <h2 class="font-display font-bold text-3xl text-black mb-10">The People Behind Narvick</h2>
           <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
             <div class="border-l border-narvick-border pl-6">
-              <div class="w-10 h-10 bg-zinc-100 text-narvick-navy font-semibold text-xs flex items-center justify-center rounded-[4px] mb-5">F&amp;</div>
+              <div class="w-16 h-16 rounded-[4px] bg-[#6E4A30] border border-narvick-border overflow-hidden mb-5 flex items-center justify-center relative">
+                <img src="assets/founder.jpg" alt="Founder & CEO of Narvick Technologies" class="w-full h-full object-cover object-top" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');" />
+                <span class="hidden text-white font-semibold text-xs">F&amp;</span>
+              </div>
               <h3 class="font-display font-bold text-lg text-black">Founder &amp; CEO</h3>
               <p class="text-[12px] font-medium text-narvick-blue mb-3">Narvick Technologies</p>
               <p class="text-[14px] text-narvick-slate leading-relaxed">Visionary behind Narvick's mission to make precise, reliable software accessible to all.</p>
             </div>
             <div class="border-l border-narvick-border pl-6">
-              <div class="w-10 h-10 bg-zinc-100 text-narvick-navy font-semibold text-xs flex items-center justify-center rounded-[4px] mb-5">Ho</div>
+              <div class="w-16 h-16 bg-zinc-100 text-narvick-navy font-semibold text-xs flex items-center justify-center rounded-[4px] mb-5">Ho</div>
               <h3 class="font-display font-bold text-lg text-black">Head of Engineering</h3>
               <p class="text-[12px] font-medium text-narvick-blue mb-3">Narvick Technologies</p>
               <p class="text-[14px] text-narvick-slate leading-relaxed">Leads the technical direction and architecture of Narvick's core product suite.</p>
             </div>
             <div class="border-l border-narvick-border pl-6">
-              <div class="w-10 h-10 bg-zinc-100 text-narvick-navy font-semibold text-xs flex items-center justify-center rounded-[4px] mb-5">Ho</div>
+              <div class="w-16 h-16 bg-zinc-100 text-narvick-navy font-semibold text-xs flex items-center justify-center rounded-[4px] mb-5">Ho</div>
               <h3 class="font-display font-bold text-lg text-black">Head of Product</h3>
               <p class="text-[12px] font-medium text-narvick-blue mb-3">Narvick Technologies</p>
               <p class="text-[14px] text-narvick-slate leading-relaxed">Shapes the product roadmap and ensures every feature earns its place.</p>
@@ -575,8 +524,16 @@
           <div class="lg:col-span-4 space-y-8">
             <div>
               <p class="text-[11px] font-semibold tracking-[0.16em] uppercase text-narvick-blue mb-4">Reach Us</p>
-              <p class="text-[11px] font-semibold tracking-[0.14em] uppercase text-narvick-slate mb-1">Web</p>
-              <p class="text-[15px] font-medium text-black">narvick.online</p>
+              <div class="space-y-4">
+                <div>
+                  <p class="text-[11px] font-semibold tracking-[0.14em] uppercase text-narvick-slate mb-1">Email</p>
+                  <a href="mailto:hello@narvick.online" class="text-[15px] font-medium text-black hover:text-narvick-blue transition-colors">hello@narvick.online</a>
+                </div>
+                <div>
+                  <p class="text-[11px] font-semibold tracking-[0.14em] uppercase text-narvick-slate mb-1">Web</p>
+                  <p class="text-[15px] font-medium text-black">narvick.online</p>
+                </div>
+              </div>
             </div>
             <div class="border-t border-narvick-border pt-6">
               <p class="text-[11px] font-semibold tracking-[0.16em] uppercase text-narvick-blue mb-4">Inquiry Types</p>
@@ -637,113 +594,48 @@
       </div>
     </section>
 
-    <!-- ==================== PAGE 5: PARTNERS & CAREERS ==================== -->
+    <!-- ==================== PAGE 5: PARTNERS & INVESTORS ==================== -->
     <section id="page-partners" class="page-section">
       <div class="max-w-7xl mx-auto px-6 lg:px-8 py-20 lg:py-24">
-        <p class="text-[11px] font-semibold tracking-[0.16em] uppercase text-narvick-blue mb-3">Careers &amp; Partners</p>
+        <p class="text-[11px] font-semibold tracking-[0.16em] uppercase text-narvick-blue mb-3">Partners &amp; Investors</p>
         <h1 class="font-display font-bold text-4xl md:text-6xl tracking-tight text-black max-w-2xl leading-[1.05] mb-6">
-          Build the Future With Us.
+          Back What We're Building.
         </h1>
         <p class="text-[17px] text-narvick-slate max-w-xl mb-16">
-          We're looking for builders, believers, and partners who share our conviction that great technology changes lives.
+          We're connecting with investors, grant makers, donors, and strategic partners who want to support or fund Narvick Technologies.
         </p>
-
-        <!-- Careers -->
-        <div class="border-t border-narvick-border pt-14 mb-20">
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-12">
-            <div class="lg:col-span-4">
-              <p class="text-[11px] font-semibold tracking-[0.16em] uppercase text-narvick-blue">Careers</p>
-            </div>
-            <div class="lg:col-span-8">
-              <h2 class="font-display font-bold text-3xl text-black mb-3">Join the Team</h2>
-              <p class="text-[15px] text-narvick-slate max-w-xl leading-relaxed">
-                Narvick Technologies is a small, focused team building ambitious products. We hire people who care deeply about craft, move with urgency, and take ownership of outcomes.
-              </p>
-            </div>
-          </div>
-
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-14">
-            <div class="border-l border-narvick-border pl-6">
-              <h3 class="font-display font-bold text-lg text-black mb-2">Ownership</h3>
-              <p class="text-[14px] text-narvick-slate">We hire people who treat the product like it's theirs — because it is.</p>
-            </div>
-            <div class="border-l border-narvick-border pl-6">
-              <h3 class="font-display font-bold text-lg text-black mb-2">Craft</h3>
-              <p class="text-[14px] text-narvick-slate">We care about the details. Good enough is never good enough.</p>
-            </div>
-            <div class="border-l border-narvick-border pl-6">
-              <h3 class="font-display font-bold text-lg text-black mb-2">Urgency</h3>
-              <p class="text-[14px] text-narvick-slate">We move fast without cutting corners. Speed and quality aren't opposites.</p>
-            </div>
-          </div>
-
-          <div class="divide-y divide-narvick-border border-y border-narvick-border">
-            <div class="py-6 flex items-center justify-between gap-4">
-              <div>
-                <h3 class="font-display font-semibold text-[16px] text-black">Frontend Engineer</h3>
-                <p class="text-[13px] text-narvick-slate">Engineering &middot; Full-time &middot; Remote</p>
-              </div>
-              <a href="#contact" class="text-[13px] font-semibold text-narvick-blue hover:underline whitespace-nowrap">Apply &nearr;</a>
-            </div>
-            <div class="py-6 flex items-center justify-between gap-4">
-              <div>
-                <h3 class="font-display font-semibold text-[16px] text-black">Backend Engineer</h3>
-                <p class="text-[13px] text-narvick-slate">Engineering &middot; Full-time &middot; Remote</p>
-              </div>
-              <a href="#contact" class="text-[13px] font-semibold text-narvick-blue hover:underline whitespace-nowrap">Apply &nearr;</a>
-            </div>
-            <div class="py-6 flex items-center justify-between gap-4">
-              <div>
-                <h3 class="font-display font-semibold text-[16px] text-black">Product Designer</h3>
-                <p class="text-[13px] text-narvick-slate">Product &middot; Full-time &middot; Remote</p>
-              </div>
-              <a href="#contact" class="text-[13px] font-semibold text-narvick-blue hover:underline whitespace-nowrap">Apply &nearr;</a>
-            </div>
-            <div class="py-6 flex items-center justify-between gap-4">
-              <div>
-                <h3 class="font-display font-semibold text-[16px] text-black">Growth &amp; Marketing Lead</h3>
-                <p class="text-[13px] text-narvick-slate">Growth &middot; Full-time &middot; Remote</p>
-              </div>
-              <a href="#contact" class="text-[13px] font-semibold text-narvick-blue hover:underline whitespace-nowrap">Apply &nearr;</a>
-            </div>
-          </div>
-          <p class="mt-6 text-[13px] text-narvick-slate">
-            Don't see your role? We're always open to exceptional people.
-            <a href="#contact" class="font-semibold text-narvick-blue hover:underline ml-1">Send Your Application &nearr;</a>
-          </p>
-        </div>
 
         <!-- Partners & Investors -->
         <div class="border-t border-narvick-border pt-14">
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-12">
             <div class="lg:col-span-4">
-              <p class="text-[11px] font-semibold tracking-[0.16em] uppercase text-narvick-blue">Partners &amp; Investors</p>
+              <p class="text-[11px] font-semibold tracking-[0.16em] uppercase text-narvick-blue">Investment &amp; Backing</p>
             </div>
             <div class="lg:col-span-8">
-              <h2 class="font-display font-bold text-3xl text-black mb-3">Partner With Narvick</h2>
+              <h2 class="font-display font-bold text-3xl text-black mb-3">Invest or Support Narvick</h2>
               <p class="text-[15px] text-narvick-slate max-w-xl leading-relaxed">
-                We're building for the long term and we're selective about who we grow with. If you're a strategic partner, investor, or institution that sees what we see — let's talk.
+                We're building for the long term and we're selective about who we grow with. Whether you're looking to invest, donate toward early-stage R&amp;D, or partner at an institutional level — let's talk.
               </p>
             </div>
           </div>
 
           <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
             <div class="border-l border-narvick-border pl-6">
-              <h3 class="font-display font-bold text-lg text-black mb-2">Strategic Partners</h3>
-              <p class="text-[14px] text-narvick-slate leading-relaxed">Businesses, platforms, and institutions that want to integrate, co-build, or distribute Narvick products.</p>
-            </div>
-            <div class="border-l border-narvick-border pl-6">
               <h3 class="font-display font-bold text-lg text-black mb-2">Investors</h3>
-              <p class="text-[14px] text-narvick-slate leading-relaxed">We're building a portfolio of precise, reliable software ventures with strong fundamentals.</p>
+              <p class="text-[14px] text-narvick-slate leading-relaxed">Angel backers, syndicates, and funds interested in equity or structured backing across our software ventures.</p>
             </div>
             <div class="border-l border-narvick-border pl-6">
-              <h3 class="font-display font-bold text-lg text-black mb-2">Institutional Partners</h3>
-              <p class="text-[14px] text-narvick-slate leading-relaxed">Universities, government bodies, and organisations interested in deploying CosmoRide and CodeBridge at scale.</p>
+              <h3 class="font-display font-bold text-lg text-black mb-2">Donations &amp; Grants</h3>
+              <p class="text-[14px] text-narvick-slate leading-relaxed">Supporters, foundations, and community champions looking to fund student-focused tools and early research.</p>
+            </div>
+            <div class="border-l border-narvick-border pl-6">
+              <h3 class="font-display font-bold text-lg text-black mb-2">Strategic &amp; Institutional Partners</h3>
+              <p class="text-[14px] text-narvick-slate leading-relaxed">Universities, organisations, and platforms interested in co-building, distribution, or pilot deployments.</p>
             </div>
           </div>
 
           <a href="#contact" class="inline-flex items-center gap-2 px-6 py-3 bg-narvick-blue text-white text-[14px] font-semibold rounded-[4px] hover:bg-narvick-blue-hover transition-colors">
-            Start a Conversation &nearr;
+            Start an Investment Conversation &nearr;
           </a>
         </div>
       </div>
@@ -751,7 +643,7 @@
       <!-- Dark CTA Banner -->
       <div class="bg-black text-white py-20">
         <div class="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
-          <h2 class="font-display font-bold text-3xl md:text-4xl tracking-tight">Ready to work together?</h2>
+          <h2 class="font-display font-bold text-3xl md:text-4xl tracking-tight">Ready to invest or partner?</h2>
           <div class="flex flex-wrap gap-4">
             <a href="#contact" class="inline-flex items-center gap-2 px-6 py-3 bg-white text-black text-[13px] font-semibold rounded-[4px] hover:bg-zinc-200 transition-colors">Get in Touch</a>
             <a href="#products" class="inline-flex items-center gap-2 px-6 py-3 border border-white/30 text-white text-[13px] font-semibold rounded-[4px] hover:bg-white/10 transition-colors">View Our Products</a>
@@ -786,8 +678,7 @@
           <ul class="space-y-2.5 text-[14px] text-narvick-slate">
             <li><a href="#about" class="hover:text-black transition-colors">About</a></li>
             <li><a href="#products" class="hover:text-black transition-colors">Products</a></li>
-            <li><a href="#partners" class="hover:text-black transition-colors">Partners</a></li>
-            <li><a href="#partners" class="hover:text-black transition-colors">Careers</a></li>
+            <li><a href="#partners" class="hover:text-black transition-colors">Partners &amp; Investors</a></li>
           </ul>
         </div>
 
@@ -803,7 +694,11 @@
       </div>
 
       <div class="mt-12 pt-8 border-t border-narvick-border flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-[12px] text-narvick-slate">
-        <p>narvick.online</p>
+        <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
+          <p>narvick.online</p>
+          <span class="text-zinc-300" aria-hidden="true">|</span>
+          <a href="mailto:hello@narvick.online" class="hover:text-black transition-colors">hello@narvick.online</a>
+        </div>
         <p>Narvick Technologies</p>
       </div>
     </div>
@@ -824,7 +719,20 @@
       window.scrollTo({ top: 0, behavior: 'smooth' });
     };
 
+    document.addEventListener('click', (e) => {
+      const anchor = e.target.closest('a[href^="#"]');
+      if (!anchor) return;
+      const route = anchor.getAttribute('href').slice(1);
+      if (!pages.includes(route)) return;
+      e.preventDefault();
+      if (location.hash !== `#${route}`) {
+        history.pushState(null, '', `#${route}`);
+      }
+      showPage(route);
+    });
+
     window.addEventListener('hashchange', () => showPage(location.hash.replace('#', '')));
+    window.addEventListener('popstate', () => showPage(location.hash.replace('#', '')));
     if (location.hash) showPage(location.hash.replace('#', ''));
 
     // 2. Mobile Menu Toggle
@@ -832,114 +740,7 @@
       document.getElementById('mobile-menu')?.classList.toggle('hidden');
     });
 
-    // 3. Home Page Venture Slideshow (Auto-Advance + Logo Previews)
-    const tabOrder = ['marketbridge', 'atlasfind', 'codebridge', 'cosmoride', 'solis'];
-    const tabData = {
-      marketbridge: {
-        initials: 'MB',
-        svg: '',
-        url: 'https://marketbridge.com.ng',
-        category: 'Commerce',
-        status: 'Launching Soon',
-        title: 'MarketBridge',
-        subtitle: 'B2B trade infrastructure for African markets',
-        desc: 'Connecting suppliers and buyers across borders with verified listings, escrow payments, and logistics coordination.'
-      },
-      atlasfind: {
-        initials: 'AF',
-        svg: `<svg viewBox="0 0 64 64" class="w-11 h-11" fill="none"><path d="M32 10L54 22L32 34L10 22L32 10Z" fill="#0B3B2E" stroke="#10D89B" stroke-width="4" stroke-linejoin="round"/><path d="M10 32L32 44L54 32" stroke="#10D89B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 42L32 54L54 42" stroke="#10D89B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
-        url: 'https://atlas-find.vercel.app',
-        category: 'AI & Opportunity Intelligence',
-        status: 'In Development',
-        title: 'AtlasFind',
-        subtitle: 'Discover opportunities. Find your next possibility.',
-        desc: 'An AI-powered opportunity discovery and research platform bringing together scholarships, internships, jobs, and fellowships in one place.'
-      },
-      codebridge: {
-        initials: 'CB',
-        svg: `<svg viewBox="0 0 64 64" class="w-11 h-11" fill="none"><path d="M31 10C18.85 10 9 19.85 9 32C9 44.15 18.85 54 31 54H33V10H31Z" fill="#0E4B82"/><path d="M33 10H39C47.84 10 55 16.27 55 24C55 27.6 53.3 30.8 50.5 33C53.9 35.4 56 39.2 56 43.5C56 50.4 48.8 54 39.5 54H33V10Z" fill="#53B7D3"/><path d="M38 24H26C21.58 24 18 27.58 18 32C18 36.42 21.58 40 26 40H38V34.5H27C25.62 34.5 24.5 33.38 24.5 32C24.5 30.62 25.62 29.5 27 29.5H38V24Z" fill="#E5E7EB"/></svg>`,
-        url: 'https://code-bridge-rosy.vercel.app',
-        category: 'Software Engineering',
-        status: 'In Development',
-        title: 'CodeBridge',
-        subtitle: 'Your vision. Our engineering. Built to make an impact.',
-        desc: 'A custom software development and digital solutions platform connecting businesses and entrepreneurs with engineering capabilities.'
-      },
-      cosmoride: {
-        initials: 'CR',
-        svg: `<svg viewBox="0 0 64 64" class="w-11 h-11" fill="none"><path d="M47 16C42.5 11.5 36.2 9 29.5 9C16.5 9 6 19.5 6 32.5C6 45.5 16.5 56 29.5 56C35 56 40.2 54.1 44.3 50.8" stroke="#1E3A5F" stroke-width="8" stroke-linecap="round"/><path d="M29 55C29 44 37 38 35 28C34 24 31 20 27 17" stroke="#0F2C59" stroke-width="11" stroke-linecap="round"/><path d="M31 53C31 46 34 42 35 37" stroke="#FFFFFF" stroke-width="2.5" stroke-dasharray="4 4" stroke-linecap="round"/></svg>`,
-        url: '',
-        category: 'Mobility & Transport',
-        status: 'In Development',
-        title: 'CosmoRide',
-        subtitle: 'Smarter mobility for campuses and organised communities.',
-        desc: 'Institutional transportation platform combining scheduled shuttles, digital bookings, QR-based boarding, and real-time departure info.'
-      },
-      solis: {
-        initials: 'SO',
-        svg: `<svg viewBox="0 0 64 64" class="w-11 h-11" fill="none"><path d="M32 10L48 22C42 20 32 23 26 30L14 22L32 10Z" fill="#94A3B8"/><path d="M32 54L16 42C22 44 32 41 38 34L50 42L32 54Z" fill="#475569"/><path d="M14 22C14 30 22 36 32 32C24 28 22 22 32 10L14 22Z" fill="#64748B" opacity="0.85"/></svg>`,
-        url: '',
-        category: 'R&D',
-        status: 'R&D',
-        title: 'Solis OS',
-        subtitle: 'Intelligent workspace and operational software.',
-        desc: 'Currently in research and development within Narvick Technologies, exploring unified tools for modern digital teams.'
-      }
-    };
-
-    const tabBtns = document.querySelectorAll('.home-tab');
-    const panel = document.getElementById('home-venture-panel');
-    const slideProgress = document.getElementById('slide-progress');
-    let activeIndex = 0;
-    const SLIDE_DURATION = 5000;
-    let progressStart = Date.now();
-    let isPaused = false;
-
-    const renderSlide = (index) => {
-      activeIndex = (index + tabOrder.length) % tabOrder.length;
-      const key = tabOrder[activeIndex];
-      const data = tabData[key];
-      tabBtns.forEach(b => {
-        const isCurrent = b.dataset.tab === key;
-        b.className = isCurrent
-          ? 'home-tab px-4 py-2 text-[13px] font-medium rounded-[4px] border transition-colors bg-narvick-blue text-white border-narvick-blue'
-          : 'home-tab px-4 py-2 text-[13px] font-medium rounded-[4px] border transition-colors bg-white text-narvick-slate border-narvick-border hover:border-narvick-navy hover:text-narvick-navy';
-      });
-      if (panel) panel.style.opacity = '0.55';
-      setTimeout(() => {
-        document.getElementById('tab-category').textContent = data.category;
-        document.getElementById('tab-counter').textContent = `0${activeIndex + 1} / 0${tabOrder.length}`;
-        document.getElementById('tab-status').textContent = data.status;
-        document.getElementById('tab-title').textContent = data.title;
-        document.getElementById('tab-subtitle').textContent = data.subtitle;
-        document.getElementById('tab-desc').textContent = data.desc;
-        document.getElementById('tab-logo-fallback').innerHTML = data.svg || data.initials;
-        const link = document.getElementById('tab-live-link');
-        if (data.url) { link.href = data.url; link.classList.remove('hidden'); }
-        else { link.classList.add('hidden'); }
-        if (panel) panel.style.opacity = '1';
-      }, 120);
-      progressStart = Date.now();
-      if (slideProgress) slideProgress.style.width = '0%';
-    };
-
-    tabBtns.forEach(b => b.addEventListener('click', () => renderSlide(tabOrder.indexOf(b.dataset.tab))));
-    document.getElementById('slide-prev')?.addEventListener('click', () => renderSlide(activeIndex - 1));
-    document.getElementById('slide-next')?.addEventListener('click', () => renderSlide(activeIndex + 1));
-    panel?.addEventListener('mouseenter', () => { isPaused = true; });
-    panel?.addEventListener('mouseleave', () => {
-      isPaused = false;
-      progressStart = Date.now() - ((parseFloat(slideProgress?.style.width) || 0) / 100) * SLIDE_DURATION;
-    });
-
-    setInterval(() => {
-      if (isPaused || !document.getElementById('page-home')?.classList.contains('is-active')) return;
-      const elapsed = Date.now() - progressStart;
-      if (slideProgress) slideProgress.style.width = `${Math.min((elapsed / SLIDE_DURATION) * 100, 100)}%`;
-      if (elapsed >= SLIDE_DURATION) renderSlide(activeIndex + 1);
-    }, 60);
-
-    // 4. Contact Form Handler (Client-side only; no backend/Supabase wired yet)
+    // 3. Contact Form Handler (Client-side only; no backend/Supabase wired yet)
     document.getElementById('contact-form')?.addEventListener('submit', (e) => {
       e.preventDefault();
       document.getElementById('form-status')?.classList.remove('hidden');
